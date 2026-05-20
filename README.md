@@ -11,7 +11,7 @@
 
 ### About
 
-CS student at Fordham University (Minor in Economics, '28) focused on building at the intersection of **AI, healthcare technology, and data science**. I like working on things that are technically interesting and actually useful — whether that's a full-stack platform, a neural net, or a data pipeline.
+Hey! I'm Swapnil, a CS student at Fordham University with a minor in Economics ('28). I'm into data science, AI/ML, and full-stack dev, and I'm looking to break into either fintech or healthcare tech down the line. I like working on things that are technically interesting and actually useful — whether that's a full-stack platform, a neural net, or a data pipeline. At the end of the day I want my work to have a real impact on people.
 
 Currently working as an **IT Tech Assistant at Fordham** and building projects in ML and full-stack dev.
 
@@ -33,6 +33,8 @@ Currently working as an **IT Tech Assistant at Fordham** and building projects i
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat-square&logo=html5&logoColor=white)
 
