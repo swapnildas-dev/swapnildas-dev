@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:38bdf8&height=160&section=header&text=Swapnil%20Das&fontSize=42&fontColor=f8fafc&fontAlignY=55&desc=CS%20%40%20Fordham%20·%20AI%20%2F%20Data%20Science%20%2F%20Full-Stack&descSize=15&descAlignY=75&descColor=94a3b8" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swapnil-das-64261931a/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sd63@fordham.edu)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:swapnildas54321@gmail.com)
 
 </div>
 
